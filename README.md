@@ -1,9 +1,6 @@
 # 🛡️ Driver Safety Monitoring System
 
 > Real-time AI-powered driver monitoring system with face recognition, drowsiness detection, head pose estimation, fatigue scoring, and weapon/threat detection — built with Flask, OpenCV, dlib, face_recognition, and YOLOv8.
-# 🛡️ Driver Safety Monitoring System
-
-> Real-time AI-powered driver monitoring system with face recognition, drowsiness detection, head pose estimation, fatigue scoring, and weapon/threat detection — built with Flask, OpenCV, dlib, face_recognition, and YOLOv8.
 
 ## ✨ Features
 
